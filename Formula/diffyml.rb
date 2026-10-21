@@ -5,21 +5,21 @@
 class Diffyml < Formula
   desc "Structural diff tool for YAML files"
   homepage "https://github.com/szhekpisov/diffyml"
-  version "1.8.2"
+  version "1.8.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/szhekpisov/diffyml/releases/download/v1.8.2/diffyml_1.8.2_darwin_amd64.tar.gz"
-      sha256 "1e72826a2cbe432c47e49ead0db7dd27676afe9e717c21a91765b2bce2ec1bfa"
+      url "https://github.com/szhekpisov/diffyml/releases/download/v1.8.3/diffyml_1.8.3_darwin_amd64.tar.gz"
+      sha256 "8c9789fa787556ea0b7a734814592257c39a5eb51d6f359cbcdf5e4c70a99bfe"
 
       define_method(:install) do
         bin.install "diffyml"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/szhekpisov/diffyml/releases/download/v1.8.2/diffyml_1.8.2_darwin_arm64.tar.gz"
-      sha256 "67291c21d6c792c9f21eea0c8ae4e01938ab2f2f2b81954e7688ca9dd33ada41"
+      url "https://github.com/szhekpisov/diffyml/releases/download/v1.8.3/diffyml_1.8.3_darwin_arm64.tar.gz"
+      sha256 "1d32d530b7a0604d80ef2fed8a1597357e9775fa0c92fdbc502378e80d933f50"
 
       define_method(:install) do
         bin.install "diffyml"
@@ -29,15 +29,15 @@ class Diffyml < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/szhekpisov/diffyml/releases/download/v1.8.2/diffyml_1.8.2_linux_amd64.tar.gz"
-      sha256 "efeb4e783dc8501756b22b6b7307b5f05b127201ec7f5b235a1c71117708d772"
+      url "https://github.com/szhekpisov/diffyml/releases/download/v1.8.3/diffyml_1.8.3_linux_amd64.tar.gz"
+      sha256 "4283dd3842d87ff9def4a2649ae2627ce90dce2602e2b23fe0a54d1e829f1c42"
       define_method(:install) do
         bin.install "diffyml"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/szhekpisov/diffyml/releases/download/v1.8.2/diffyml_1.8.2_linux_arm64.tar.gz"
-      sha256 "91e82cde6bcf9ca2bd942dbcc0dec584cb310bf2401791d2cbbec188970daf36"
+      url "https://github.com/szhekpisov/diffyml/releases/download/v1.8.3/diffyml_1.8.3_linux_arm64.tar.gz"
+      sha256 "9e7e3055e7f91e7dcbac65bca7bc7e403f5f32c98bf7730a1d70dc4da4680d9e"
       define_method(:install) do
         bin.install "diffyml"
       end
